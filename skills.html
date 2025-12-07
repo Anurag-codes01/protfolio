@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills | Anurag Singh</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        .skill-tags span {
+            display: inline-block;
+            background: rgba(102, 252, 241, 0.1);
+            color: var(--primary);
+            padding: 5px 15px;
+            border-radius: 20px;
+            margin: 5px;
+            font-size: 0.9rem;
+            border: 1px solid var(--primary);
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Anurag<span style="color:var(--white)">.Dev</span></a>
+            <div class="hamburger"><i class="fas fa-bars"></i></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="achievements.html">Achievements</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="text-center">
+                <h1 class="title">My Skills</h1>
+            </div>
+
+            <div class="card-grid">
+                <div class="card skill-card">
+                    <div class="text-center" style="margin-bottom: 20px;">
+                        <i class="fas fa-code" style="font-size: 3rem; color: var(--secondary);"></i>
+                    </div>
+                    <h3 class="text-center" style="color: var(--white); margin-bottom: 15px;">Programming & DSA</h3>
+                    <div class="skill-tags text-center">
+                        <span>Data Structures (DSA)</span>
+                        <span>Algorithms</span>
+                        <span>OOPs</span>
+                        <span>C++</span>
+                        <span>Java</span>
+                        <span>Python</span>
+                    </div>
+                </div>
+
+                <div class="card skill-card">
+                    <div class="text-center" style="margin-bottom: 20px;">
+                        <i class="fas fa-microchip" style="font-size: 3rem; color: var(--secondary);"></i>
+                    </div>
+                    <h3 class="text-center" style="color: var(--white); margin-bottom: 15px;">Core CS</h3>
+                    <div class="skill-tags text-center">
+                        <span>Operating Systems (OS)</span>
+                        <span>Computer Networks (CN)</span>
+                        <span>DBMS</span>
+                        <span>System Design</span>
+                    </div>
+                </div>
+
+                <div class="card skill-card">
+                    <div class="text-center" style="margin-bottom: 20px;">
+                        <i class="fas fa-laptop-code" style="font-size: 3rem; color: var(--secondary);"></i>
+                    </div>
+                    <h3 class="text-center" style="color: var(--white); margin-bottom: 15px;">Web Development</h3>
+                    <div class="skill-tags text-center">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                        <span>React.js</span>
+                        <span>Node.js</span>
+                        <span>Express.js</span>
+                        <span>MongoDB</span>
+                        <span>MySQL</span>
+                    </div>
+                </div>
+
+                <div class="card skill-card">
+                    <div class="text-center" style="margin-bottom: 20px;">
+                        <i class="fas fa-tools" style="font-size: 3rem; color: var(--secondary);"></i>
+                    </div>
+                    <h3 class="text-center" style="color: var(--white); margin-bottom: 15px;">Tools & Platforms</h3>
+                    <div class="skill-tags text-center">
+                        <span>Git & GitHub</span>
+                        <span>VS Code</span>
+                        <span>LeetCode</span>
+                        <span>Postman</span>
+                        <span>Linux</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <div id="scrollToTop"><i class="fas fa-arrow-up"></i></div>
+
+    <footer>
+        <div class="container text-center">
+            <p>&copy; 2025 Anurag Singh. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        $(document).ready(function () {
+            $('.skill-card').hover(
+                function () {
+                    $(this).stop().animate({
+                        borderWidth: "2px",
+                        borderColor: "#66fcf1",
+                        opacity: 1
+                    }, 200);
+                    $(this).find('i').animate({
+                        fontSize: "3.5rem"
+                    }, 200);
+                },
+                function () {
+                    $(this).stop().animate({
+                        borderWidth: "1px",
+                        borderColor: "transparent",
+                        opacity: 0.9
+                    }, 200);
+                    $(this).find('i').animate({
+                        fontSize: "3rem"
+                    }, 200);
+                }
+            );
+        });
+    </script>
+</body>
+
+</html>

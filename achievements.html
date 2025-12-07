@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Achievements | Anurag Singh</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        .achievement-section {
+            display: none;
+            margin-bottom: 40px;
+        }
+
+        .achievement-section h2 {
+            color: var(--primary);
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+        }
+
+        .achievement-list {
+            background: var(--card-bg);
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid var(--secondary);
+        }
+
+        .achievement-item {
+            margin-bottom: 10px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        .achievement-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .achievement-item strong {
+            color: var(--white);
+            display: block;
+            margin-bottom: 4px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Anurag<span style="color:var(--white)">.Dev</span></a>
+            <div class="hamburger"><i class="fas fa-bars"></i></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="achievements.html">Achievements</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="text-center">
+                <h1 class="title">Honors & Activities</h1>
+            </div>
+
+            <div class="row" style="margin-top: 20px;">
+
+                <div class="achievement-section">
+                    <h2><i class="fas fa-certificate"></i> Certifications</h2>
+                    <div class="achievement-list">
+                        <div class="achievement-item">
+                            <strong>Python Programming – Beginner to Master</strong>
+                            <span>Udemy</span>
+                        </div>
+                        <div class="achievement-item">
+                            <strong>CSS, JavaScript and Python Programming</strong>
+                            <span>Udemy</span>
+                        </div>
+                        <div class="achievement-item">
+                            <strong>Foundations of Front-end Web Development</strong>
+                            <span>Course</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="achievement-section">
+                    <h2><i class="fas fa-laptop-code"></i> Hackathons</h2>
+                    <div class="achievement-list">
+                        <div class="achievement-item">
+                            <strong>Oddo X NMIT Hackathon, 2025</strong>
+                            <span>Participant - Built innovative solutions under time constraints.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="achievement-section">
+                    <h2><i class="fas fa-medal"></i> Sports</h2>
+                    <div class="achievement-list">
+                        <div class="achievement-item">
+                            <strong>State Level Kabaddi</strong>
+                        </div>
+                        <div class="achievement-item">
+                            <strong>State Level Athletics</strong>
+                        </div>
+                        <div class="achievement-item">
+                            <strong>District Level Football</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="achievement-section">
+                    <h2><i class="fas fa-palette"></i> Art & Club Activities</h2>
+                    <div class="achievement-list">
+                        <div class="achievement-item">
+                            <strong>Member of Art-ED (CMRIT Art Club)</strong>
+                            <span>Organized events: Mood on Canvas, Hand Painting, Object Drawing, On Spot
+                                Sketch.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="achievement-section">
+                    <h2><i class="fas fa-theater-masks"></i> Cultural Fests & Management</h2>
+                    <div class="achievement-list">
+                        <div class="achievement-item">
+                            <strong>Cultura 2025</strong>
+                            <span>Poster making & Management Team.</span>
+                        </div>
+                        <div class="achievement-item">
+                            <strong>AURA 2024</strong>
+                            <span>Posters, Decoration & Management.</span>
+                        </div>
+                        <div class="achievement-item">
+                            <strong>Spardha 2024</strong>
+                            <span>Decor & Management.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="achievement-section">
+                    <h2><i class="fas fa-users"></i> Leadership</h2>
+                    <div class="achievement-list">
+                        <div class="achievement-item">
+                            <strong>Vice Captain</strong>
+                            <span>Kabaddi Club of CMRIT. Led the team in various tournaments.</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <div id="scrollToTop"><i class="fas fa-arrow-up"></i></div>
+
+    <footer>
+        <div class="container text-center">
+            <p>&copy; 2025 Anurag Singh. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        $(document).ready(function () {
+            $('.achievement-section').each(function (index) {
+                $(this).delay(index * 200).fadeIn(800);
+            });
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anurag Singh | Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Anurag<span style="color:var(--white)">.Dev</span></a>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="achievements.html">Achievements</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero section-padding"
+        style="min-height: 80vh; display: flex; align-items: center; justify-content: center;">
+        <div class="container text-center hero-content">
+            <div class="profile-img-container" style="margin-bottom: 30px;">
+                <img src="me.jpeg" alt="Anurag Singh"
+                    style="width: 200px; height: 200px; border-radius: 50%; object-fit: cover; margin: 0 auto; border: 3px solid var(--primary); box-shadow: 0 0 20px rgba(102, 252, 241, 0.3);">
+            </div>
+
+            <h1 style="font-size: 3rem; margin-bottom: 10px; color: var(--white);">I'm <span
+                    style="color: var(--primary);">Anurag Singh</span></h1>
+            <h3 style="font-size: 1.5rem; margin-bottom: 20px; font-weight: 400;">Aspiring Full Stack Web Developer &
+                Problem Solver</h3>
+            <p style="max-width: 600px; margin: 0 auto 30px; color: #888;">
+                Creating intuitive and dynamic user experiences with modern web technologies.
+                Passionate about solving complex problems and building impactful applications.
+            </p>
+
+            <div class="btn-group">
+                <a href="projects.html" class="btn btn-filled">View Projects</a>
+                <a href="contact.html" class="btn">Contact Me</a>
+            </div>
+        </div>
+    </section>
+
+    <div id="scrollToTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <footer class="text-center">
+        <div class="container">
+            <p>&copy; 2025 Anurag Singh. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        $(document).ready(function () {
+            $('.profile-img-container img').hover(
+                function () {
+                    $(this).css({
+                        'transform': 'scale(1.1)',
+                        'border-color': 'var(--secondary)',
+                        'transition': 'all 0.3s ease'
+                    });
+                }, function () {
+                    $(this).css({
+                        'transform': 'scale(1)',
+                        'border-color': 'var(--primary)'
+                    });
+                }
+            );
+        });
+    </script>
+</body>
+
+</html>

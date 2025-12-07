@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Anurag Singh</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        .project-details {
+            display: none;
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .tech-stack {
+            font-size: 0.9rem;
+            color: var(--secondary);
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Anurag<span style="color:var(--white)">.Dev</span></a>
+            <div class="hamburger"><i class="fas fa-bars"></i></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="achievements.html">Achievements</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="text-center">
+                <h1 class="title">My Projects</h1>
+            </div>
+
+            <div class="card-grid">
+
+                <div class="card">
+                    <div
+                        style="height: 200px; background: #222; margin-bottom: 15px; border-radius: 5px; display: flex; align-items: center; justify-content: center; overflow: hidden;">
+                        <i class="fas fa-leaf" style="font-size: 5rem; color: #4CAF50;"></i>
+                    </div>
+                    <h3 style="color: var(--white);">IoT Smart Irrigation System</h3>
+                    <p class="tech-stack">Arduino | C++ | Sensors</p>
+                    <p>Automated irrigation system using soil moisture sensors to detect water levels and control pumps
+                        automatically.</p>
+
+                    <button class="btn btn-view-details"
+                        style="margin-top: 15px; font-size: 0.9rem; padding: 8px 20px;">View Details</button>
+
+                    <div class="project-details">
+                        <p style="margin-bottom: 10px;"><strong>Key Features:</strong></p>
+                        <ul style="list-style: disc; padding-left: 20px; margin-bottom: 15px;">
+                            <li>Real-time soil moisture monitoring.</li>
+                            <li>Automatic water pump control based on threshold.</li>
+                            <li>Recognized as <strong>Best Mini Project</strong>.</li>
+                        </ul>
+                        <div style="display: flex; gap: 10px;">
+                            <a href="#" style="color: var(--primary);"><i class="fab fa-github"></i> GitHub Repo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div
+                        style="height: 200px; background: #222; margin-bottom: 15px; border-radius: 5px; display: flex; align-items: center; justify-content: center; overflow: hidden;">
+                        <i class="fas fa-utensils" style="font-size: 5rem; color: #FF5722;"></i>
+                    </div>
+                    <h3 style="color: var(--white);">Hunger Chain</h3>
+                    <p class="tech-stack">MERN Stack (MongoDB, Express, React, Node)</p>
+                    <p>A web application connecting donors with surplus food to NGOs and orphanages to reduce food
+                        wastage.</p>
+
+                    <button class="btn btn-view-details"
+                        style="margin-top: 15px; font-size: 0.9rem; padding: 8px 20px;">View Details</button>
+
+                    <div class="project-details">
+                        <p style="margin-bottom: 10px;"><strong>Key Features:</strong></p>
+                        <ul style="list-style: disc; padding-left: 20px; margin-bottom: 15px;">
+                            <li>Donor registration and food listing.</li>
+                            <li>Real-time notifications for nearby NGOs.</li>
+                            <li>Admin dashboard for tracking donations.</li>
+                        </ul>
+                        <div style="display: flex; gap: 10px;">
+                            <a href="#" style="color: var(--primary);"><i class="fab fa-github"></i> GitHub Repo</a>
+                            <a href="#" style="color: var(--primary);"><i class="fas fa-external-link-alt"></i> Live
+                                Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <div id="scrollToTop"><i class="fas fa-arrow-up"></i></div>
+
+    <footer>
+        <div class="container text-center">
+            <p>&copy; 2025 Anurag Singh. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        $(document).ready(function () {
+            $('.btn-view-details').click(function () {
+                var details = $(this).siblings('.project-details');
+
+                details.slideToggle(400);
+
+                if ($(this).text() === "View Details") {
+                    $(this).text("Show Less");
+                } else {
+                    $(this).text("View Details");
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>

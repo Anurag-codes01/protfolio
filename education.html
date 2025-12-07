@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education | Anurag Singh</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <style>
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px 0;
+        }
+
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 4px;
+            background-color: var(--secondary);
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -2px;
+        }
+
+        .timeline-item {
+            padding: 10px 40px;
+            position: relative;
+            background-color: inherit;
+            width: 50%;
+            visibility: hidden;
+        }
+
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            right: -10px;
+            background-color: var(--bg-color);
+            border: 4px solid var(--primary);
+            top: 15px;
+            border-radius: 50%;
+            z-index: 1;
+        }
+
+        .left {
+            left: 0;
+        }
+
+        .right {
+            left: 50%;
+        }
+
+        .left::before {
+            content: " ";
+            height: 0;
+            position: absolute;
+            top: 22px;
+            width: 0;
+            z-index: 1;
+            right: 30px;
+            border: medium solid var(--card-bg);
+            border-width: 10px 0 10px 10px;
+            border-color: transparent transparent transparent var(--card-bg);
+        }
+
+        .right::before {
+            content: " ";
+            height: 0;
+            position: absolute;
+            top: 22px;
+            width: 0;
+            z-index: 1;
+            left: 30px;
+            border: medium solid var(--card-bg);
+            border-width: 10px 10px 10px 0;
+            border-color: transparent var(--card-bg) transparent transparent;
+        }
+
+        .right::after {
+            left: -10px;
+        }
+
+        .content {
+            padding: 20px 30px;
+            background-color: var(--card-bg);
+            position: relative;
+            border-radius: 6px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+        }
+
+        .year {
+            color: var(--primary);
+            font-weight: bold;
+            font-size: 0.9rem;
+            margin-bottom: 5px;
+            display: inline-block;
+        }
+
+        .scores {
+            margin-top: 10px;
+            background: rgba(69, 162, 158, 0.2);
+            padding: 5px 10px;
+            border-radius: 5px;
+            display: inline-block;
+            font-size: 0.9rem;
+        }
+
+        @media screen and (max-width: 600px) {
+            .timeline::after {
+                left: 31px;
+            }
+
+            .timeline-item {
+                width: 100%;
+                padding-left: 70px;
+                padding-right: 25px;
+            }
+
+            .timeline-item::before {
+                left: 60px;
+                border: medium solid var(--card-bg);
+                border-width: 10px 10px 10px 0;
+                border-color: transparent var(--card-bg) transparent transparent;
+            }
+
+            .left::after,
+            .right::after {
+                left: 21px;
+            }
+
+            .right {
+                left: 0%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Anurag<span style="color:var(--white)">.Dev</span></a>
+            <div class="hamburger"><i class="fas fa-bars"></i></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="achievements.html">Achievements</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="text-center">
+                <h1 class="title">My Journey</h1>
+            </div>
+
+            <div class="timeline">
+
+                <div class="timeline-item left">
+                    <div class="content">
+                        <span class="year">2023 - 2027 (Pursuing)</span>
+                        <h3>B.E. Computer Science & Engineering</h3>
+                        <p>CMR Institute of Technology, Bangalore</p>
+                        <div class="scores">CGPA: 9.5</div>
+                    </div>
+                </div>
+
+                <div class="timeline-item right">
+                    <div class="content">
+                        <span class="year">2019 - 2021</span>
+                        <h3>Pre-University (PU)</h3>
+                        <p>Pragathi PU College, Bangalore</p>
+                        <div class="scores">Percentage: 96%</div>
+                    </div>
+                </div>
+
+                <div class="timeline-item left">
+                    <div class="content">
+                        <span class="year">2019</span>
+                        <h3>Secondary School (10th)</h3>
+                        <p>Pragathi The School, Bangalore</p>
+                        <div class="scores">Percentage: 86%</div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <div id="scrollToTop"><i class="fas fa-arrow-up"></i></div>
+
+    <footer>
+        <div class="container text-center">
+            <p>&copy; 2025 Anurag Singh. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script>
+        $(document).ready(function () {
+            $('.timeline-item.left').css({ 'position': 'relative', 'left': '-100px', 'opacity': '0' });
+            $('.timeline-item.right').css({ 'position': 'relative', 'left': '100px', 'opacity': '0' });
+
+            function animateTimeline() {
+                $('.timeline-item').each(function () {
+                    var bottom_of_object = $(this).offset().top + $(this).outerHeight() * 0.2;
+                    var bottom_of_window = $(window).scrollTop() + $(window).height();
+
+                    if (bottom_of_window > bottom_of_object) {
+                        $(this).css('visibility', 'visible');
+
+
+                        if ($(this).hasClass('left')) {
+                            $(this).animate({ 'left': '0', 'opacity': '1' }, 800);
+                        } else {
+                            var targetLeft = $(this).hasClass('right') && $(window).width() > 600 ? '50%' : '0';
+                            $(this).animate({ 'left': targetLeft, 'opacity': '1' }, 800);
+
+                        }
+                    }
+                });
+            }
+
+            if ($(window).width() > 600) {
+                $('.timeline-item.left').css({ 'left': '-50px' });
+                $('.timeline-item.right').css({ 'left': 'calc(50% + 50px)' });
+            } else {
+                $('.timeline-item').css({ 'left': '-50px' });
+            }
+
+            animateTimeline();
+            $(window).scroll(function () {
+                animateTimeline();
+            });
+        });
+    </script>
+</body>
+
+</html>
